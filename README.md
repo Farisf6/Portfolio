@@ -2,7 +2,7 @@
 
 Personal portfolio of Faris Mohammad, a software developer working with Python, full stack web, GenAI and agentic AI. I'm also the founder of TayyaraX, a drone research and development company.
 
-**Live site:** https://your-link.vercel.app
+**Live site:** [https://your-link.vercel.app](https://faris-mohammad-portfolio.vercel.app/)
 
 ## Built with
 - HTML, CSS and JavaScript (no framework)
