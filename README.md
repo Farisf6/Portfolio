@@ -15,5 +15,5 @@ Personal portfolio of Faris Mohammad, a software developer working with Python, 
 
 ## Contact
 - Email: farismohammad123456@gmail.com
-- LinkedIn: your link
-- GitHub: your link
+- LinkedIn: [your link](https://www.linkedin.com/in/faris-mohammad-ksa)
+- GitHub: [your link](https://github.com/Farisf6)
